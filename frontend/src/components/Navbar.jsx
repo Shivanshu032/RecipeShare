@@ -11,7 +11,7 @@ const Navbar = () => {
 	const handleLogout = () => {
 		logout();
 		navigate("/");
-	};
+	};//hirerfergrfbbefb
 
 	return (
 		<nav className="border-b bg-card/95 backdrop-blur supports-[backdrop-filter]:bg-card/60 sticky top-0 z-50 shadow-lg">
